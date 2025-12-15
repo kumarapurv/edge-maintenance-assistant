@@ -1,0 +1,17 @@
+# Python garbage
+__pycache__/
+*.pyc
+venv/
+.env
+.DS_Store
+
+# HUGE AI Models
+models/
+
+# Data
+data/
+!data/.gitkeep
+
+# IDE settings
+.vscode/
+.idea/
